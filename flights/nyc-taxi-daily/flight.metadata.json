@@ -1,0 +1,10 @@
+{
+  "name": "nyc-taxi-daily",
+  "schedule_cron": "0 6 * * *",
+  "config": {
+    "TARGET_DATABASE": "flights_demo",
+    "MONTH": "2024-01"
+  },
+  "secret_names": [],
+  "max_runtime_sec": 600
+}
