@@ -8,6 +8,7 @@ import duckdb
 DUCKS = {
     "Mallard": "Anas platyrhynchos",
     "Mandarin duck": "Aix galericulata",
+    "Wood duck": "Aix sponsa",
 }
 
 
