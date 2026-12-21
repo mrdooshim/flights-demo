@@ -1,9 +1,9 @@
 {
-  "name": "nyc-taxi-daily",
+  "name": "duck-sightings",
   "schedule_cron": "0 6 * * *",
   "config": {
     "TARGET_DATABASE": "flights_demo",
-    "MONTH": "2024-01"
+    "YEAR": "2025"
   },
   "secret_names": [],
   "max_runtime_sec": 600

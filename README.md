@@ -2,4 +2,4 @@
 
 An example repository for deploying MotherDuck Flights from GitHub.
 
-`flights/nyc-taxi-daily` loads a month of public NYC yellow taxi trips and saves daily totals to MotherDuck.
+`flights/duck-sightings` counts duck sightings by country and saves them to MotherDuck. The data comes from [GBIF](https://www.gbif.org/), the Global Biodiversity Information Facility.
