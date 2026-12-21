@@ -9,6 +9,7 @@ DUCKS = {
     "Mallard": "Anas platyrhynchos",
     "Mandarin duck": "Aix galericulata",
     "Wood duck": "Aix sponsa",
+    "American wigeon": "Mareca americana",
 }
 
 
