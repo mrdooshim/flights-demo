@@ -1,0 +1,10 @@
+{
+  "name": "pypi-downloads",
+  "schedule_cron": "0 6 * * *",
+  "config": {
+    "TARGET_DATABASE": "flights_demo",
+    "PACKAGE": "duckdb"
+  },
+  "secret_names": [],
+  "max_runtime_sec": 600
+}
