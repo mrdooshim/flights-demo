@@ -1,0 +1,9 @@
+{
+  "name": "pypi-downloads",
+  "schedule_cron": "0 6 * * *",
+  "config": {
+    "TARGET_DATABASE": "flights_demo"
+  },
+  "secret_names": [],
+  "max_runtime_sec": 600
+}
